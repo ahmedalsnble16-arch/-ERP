@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">أبو ليث ERP</string>
+    <string name="app_tagline">معمل أبو ليث لإنتاج الكيك والنواشف</string>
+    <string name="offline_ready">يعمل بدون إنترنت • SQLite محلي</string>
+    <string name="cd_app_logo">شعار أبو ليث ERP</string>
+    <string name="cd_bakery_banner">معمل أبو ليث للكيك والنواشف</string>
+    <string name="cd_product_image">صورة المنتج</string>
+    <string name="cd_sync_status">حالة المزامنة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_add">إضافة</string>
+    <string name="cd_menu">القائمة</string>
+    <string name="cd_switch_user">تبديل المستخدم</string>
+    <string name="cd_security">الأمان والصلاحيات</string>
+</resources>
